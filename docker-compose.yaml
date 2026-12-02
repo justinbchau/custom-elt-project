@@ -60,7 +60,7 @@ services:
       - POSTGRES_DB=airflow
 
   init-airflow:
-    image: apache/airflow:latest
+    image: apache/airflow:2.11.2-python3.12
     depends_on:
       - postgres
     networks:
